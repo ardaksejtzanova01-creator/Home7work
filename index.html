@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sophia Portfolio</title>
+
+  <!-- Google Font (Poppins) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (иконкалар үшін) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0c0c0c;
+      color: #fff;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: transparent;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ff004f;
+    }
+
+    header nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    header nav a:hover {
+      color: #ff004f;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 10%;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 span {
+      color: #ff004f;
+    }
+
+    .hero-text h2 {
+      font-size: 24px;
+      color: #ff004f;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background: #ff004f;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #e60046;
+    }
+
+    .btn-outline {
+      border: 2px solid #ff004f;
+      color: #ff004f;
+    }
+
+    .btn-outline:hover {
+      background: #ff004f;
+      color: white;
+    }
+
+    
+    .hero img {
+      width: 400px;
+      border-radius: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .circle-bg {
+      position: absolute;
+      right: 10%;
+      width: 450px;
+      height: 450px;
+      border-radius: 50%;
+      background: #ff004f;
+      z-index: 0;
+    }
+
+    
+    .social {
+      margin-top: 20px;
+    }
+
+    .social a {
+      color: white;
+      margin-right: 15px;
+      font-size: 20px;
+      transition: 0.3s;
+    }
+
+    .social a:hover {
+      color: #ff004f;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    <div class="logo">Sophia</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Projects</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Aknur</span></h1>
+      <h2>Creative Web Designer</h2>
+      <p>I'm a passionate web designer with a flair for creating stunning digital experiences. I build websites that are not only beautiful but also highly functional and user-friendly.</p>
+
+      <div class="buttons">
+        <a href="#" class="btn btn-outline">Hire me</a>
+        <a href="#" class="btn btn-primary">Download CV</a>
+      </div>
+
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <div class="circle-bg"></div>
+      <img src="imeges/photo_2025-09-14_23-13-25.jpg" alt="Sophia">
+    </div>
+  </section>
+
+</body>
+</html>
